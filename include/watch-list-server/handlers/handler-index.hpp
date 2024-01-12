@@ -11,6 +11,8 @@
 
 #include <httplib/httplib.h>
 
+#include <optional>
+
 #include "watch-list-server/handlers/handler-base.hpp"
 #include "watch-list-server/handlers/handler-error.hpp"
 #include "watch-list-server/handlers/handler-traits.hpp"
@@ -22,7 +24,6 @@ class HandlerIndex : public HandlerBase {
  private:
   friend struct HandlerInstance<HandlerIndex>;
 
- protected:
  protected:
   HandlerIndex();
 
